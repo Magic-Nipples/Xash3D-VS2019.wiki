@@ -1,4 +1,3 @@
-# New Console Variables:
 **[ Variable Name | Default Value | Description ]**
 * **cl_speedcap:** 1 _"caps player speed to prevent bhopping"_
 * **cl_weaponlag_amount:** 0.8 _"amount of view model lag"_
